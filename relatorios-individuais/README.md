@@ -9,7 +9,7 @@ escreve o seu nesta pasta, num arquivo `relatorio-individual-<nome>.md` (issue
 | Bruno Massahiro Watanabe | `BrunoWatanabe` | [Relatório Individual - Bruno](relatorio-individual-bruno.md) |
 | Lucas | `lucsgrcia` | [Relatório Individual - Lucas](relatorio-individual-lucas.md) |
 | Isabella Machado Doutor | `isadoutor` | [Relatório Individual - Isabella](relatorio-individual-isabella.md) |
-| Jonatas | `jonatas-kalebe` | a escrever |
+| Jonatas Kaleb | `jonatas-kalebe` | [Relatório Individual - Jonatas](relatorio-individual-jonatas.md) |
 | Pedro | `Pedroalano27` | a escrever |
 
 ## O que cada relatório traz
